@@ -1,0 +1,5 @@
+{
+  "name": "Photorealistic Image Composite",
+  "description": "An application that uses AI to create a single, high-resolution photorealistic composite image from two reference images, showing two people in a natural embrace.",
+  "requestFramePermissions": []
+}
